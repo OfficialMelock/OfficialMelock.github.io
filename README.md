@@ -17,16 +17,17 @@ Kein Abo · Keine Werbung · Kein Tracking · Kein Cloud-Zwang
 
 ---
 
-## Alle 7 Open-Source-Programme
+## Alle 8 Open-Source-Programme
 
 | | Programm | Plattform | Version | Lizenz | Download |
 | :---: | :--- | :--- | :---: | :--- | :--- |
 | <img src="assets/icons/pdf-manager.png" width="28" /> | **[PDF Manager Studio](https://github.com/OfficialMelock/PDF-Manager-Studio)** | Windows 11 (x64) | `v2.1.0` | GNU AGPL-3.0 | [Latest Release](https://github.com/OfficialMelock/PDF-Manager-Studio/releases/latest) |
-| <img src="assets/icons/workpilot.png" width="28" /> | **[WorkPilot](https://github.com/OfficialMelock/WorkPilot)** | Windows 10/11 (x64) | `v1.0.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/WorkPilot/releases/latest) |
-| <img src="assets/icons/sunglasses.svg" width="28" /> | **[Sunglasses](https://github.com/OfficialMelock/Sunglasses)** | Android 8+ (APK) | `v4.3.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/Sunglasses/releases/latest) |
-| <img src="assets/icons/andromedalink.png" width="28" /> | **[AndromedaLink](https://github.com/OfficialMelock/AndromedaLink)** | Windows 10/11 (x64) | `v1.5.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/AndromedaLink/releases/latest) |
-| <img src="assets/icons/2do-listy.png" width="28" /> | **[2_DO_Listy](https://github.com/OfficialMelock/2-DO-Listy)** | Windows 10/11 (x64) | `v1.0.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/2-DO-Listy/releases/latest) |
-| <img src="assets/icons/apartmos.png" width="28" /> | **[Apartmos](https://github.com/OfficialMelock/Apartmos)** | Windows 10/11 (x64) | `v1.0.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/Apartmos/releases/latest) |
+| <img src="assets/icons/workpilot.png" width="28" /> | **[WorkPilot](https://github.com/OfficialMelock/WorkPilot)** | Windows 10/11 (x64) | `v1.1.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/WorkPilot/releases/latest) |
+| <img src="assets/icons/allinonebaby.png" width="28" /> | **[AllinOneBaby](https://github.com/OfficialMelock/AllinOneBaby)** | Android 8+ (APK) | `v1.0.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/AllinOneBaby/releases/latest) |
+| <img src="assets/icons/sunglasses.svg" width="28" /> | **[Sunglasses](https://github.com/OfficialMelock/Sunglasses)** | Android 8+ (APK) | `v4.4.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/Sunglasses/releases/latest) |
+| <img src="assets/icons/andromedalink.png" width="28" /> | **[AndromedaLink](https://github.com/OfficialMelock/AndromedaLink)** | Windows 10/11 (x64) | `v1.6.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/AndromedaLink/releases/latest) |
+| <img src="assets/icons/2do-listy.png" width="28" /> | **[2_DO_Listy](https://github.com/OfficialMelock/2-DO-Listy)** | Windows 10/11 (x64) | `v1.1.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/2-DO-Listy/releases/latest) |
+| <img src="assets/icons/apartmos.png" width="28" /> | **[Apartmos](https://github.com/OfficialMelock/Apartmos)** | Windows 10/11 (x64) | `v1.1.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/Apartmos/releases/latest) |
 | <img src="assets/icons/findyoursim.png" width="28" /> | **[FindYourSim](https://github.com/OfficialMelock/FindYourSim)** | Windows 10/11 (x64) | `v3.0.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/FindYourSim/releases/latest) |
 
 ---

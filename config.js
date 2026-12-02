@@ -68,7 +68,7 @@ window.SITE_CONFIG = {
       id: "workpilot",
       repo: "WorkPilot",
       name: "WorkPilot",
-      version: "1.0.0",
+      version: "1.1.0",
       platform: "windows",
       featured: true,
       license: "GNU GPL-3.0",
@@ -122,10 +122,67 @@ window.SITE_CONFIG = {
       }
     },
     {
+      id: "allinonebaby",
+      repo: "AllinOneBaby",
+      name: "AllinOneBaby",
+      version: "1.0.0",
+      platform: "android",
+      featured: true,
+      license: "GNU GPL-3.0",
+      icon: "assets/icons/allinonebaby.png",
+      fullBleedIcon: true,
+      packageType: "Android 8+ (APK) · Kotlin & Jetpack Compose (100 % Offline)",
+      screenshots: [
+        {
+          src: "assets/screenshots/allinonebaby/demo.gif",
+          captionDe: "Echter Android-Walkthrough · Dashboard, U-Heft, Still-Timer, HQ-Wiegenlieder, Hörbücher & Erste Hilfe",
+          captionEn: "Real Android walkthrough · Home, Checkups, Feeding, HQ Lullabies, Audiobooks & First Aid"
+        },
+        {
+          src: "assets/screenshots/allinonebaby/01-home-health-feeding.png",
+          captionDe: "Dashboard mit 1-Tipp Schnell-Log, U-Heft/Fieber-Protokoll & Still-/Fläschchen-Tracker",
+          captionEn: "Home dashboard with 1-tap Quick Log, Health/Checkups & Nursing/Bottle tracker"
+        },
+        {
+          src: "assets/screenshots/allinonebaby/02-lullabies-audiobooks-firstaid.png",
+          captionDe: "10 HQ Stereo-Wiegenlieder, 4 × 30+ Min. Offline-Hörbücher & 12 illustrierte Erste-Hilfe-Notfälle",
+          captionEn: "10 HQ Stereo Lullabies, 4 × 30+ Min. Studio Audiobooks & 12 Illustrated First-Aid Guides"
+        }
+      ],
+      de: {
+        badge: "Neu · Top-Hit · Android",
+        tagline: "All-in-One Offline Baby-Begleiter für Eltern (DE & EN)",
+        summary:
+          "Still- & Fläschchen-Tracker, U-Heft & STIKO-Impfplan, Arzt-PDF, 10 HQ Stereo-Wiegenlieder, 4 × 30+ Min. Studio-Hörbücher, 12 illustrierte Erste-Hilfe-Notfälle + CPR-Metronom & MP4-Wachstums-Zeitraffer — ohne Internet-Berechtigung.",
+        features: [
+          "100 % Offline ohne INTERNET-Berechtigung, ohne Konto & ohne Werbung",
+          "Still-Timer (Links/Rechts), Fläschchen, Beikost, Schlaf & Fütter-Alarm",
+          "Fieber-/Medizin-Protokoll, Gelbes U-Heft (U1–U9), STIKO & 1-Tipp Arzt-PDF",
+          "10 HQ Stereo-Wiegenlieder & Einschlaf-Loops + 4 × 30+ Min. Studio-Hörbücher",
+          "12 illustrierte Erste-Hilfe-Notfälle, 110-BPM Baby-CPR-Metronom & 112-Schnellwahl",
+          "Privates Fotoalbum mit MP4-Zeitraffer, Still-Lampe, TOG-Guide & 4-stelligem PIN"
+        ]
+      },
+      en: {
+        badge: "New · Top Pick · Android",
+        tagline: "All-in-One 100% Offline Baby Companion for Parents (EN & DE)",
+        summary:
+          "Nursing & bottle tracker, checkups & fever PDF report, 10 HQ stereo lullabies, 4 × 30+ min studio audiobooks, 12 illustrated first-aid cards + 110 BPM CPR metronome & on-device MP4 growth timelapse — zero INTERNET permission.",
+        features: [
+          "100% Offline with ZERO INTERNET permission, zero accounts & zero ads",
+          "Nursing timer (L/R), bottle, solids, diaper tracker & offline feeding alarm",
+          "Timestamped fever & meds log, U1–U9 checkups, vaccines & 1-tap Doctor PDF",
+          "10 HQ stereo lullabies & sleep loops + 4 × 30+ min offline studio audiobooks",
+          "12 illustrated first-aid emergency cards, 110 BPM Baby CPR metronome & 112 dialer",
+          "Private Photo Vault with MP4 timelapse, melatonin nightlight, TOG guide & PIN lock"
+        ]
+      }
+    },
+    {
       id: "sunglasses",
       repo: "Sunglasses",
       name: "Sunglasses",
-      version: "4.3.0",
+      version: "4.4.0",
       platform: "android",
       featured: true,
       license: "GNU GPL-3.0",
@@ -182,7 +239,7 @@ window.SITE_CONFIG = {
       id: "andromedalink",
       repo: "AndromedaLink",
       name: "AndromedaLink",
-      version: "1.5.0",
+      version: "1.6.0",
       platform: "windows",
       featured: true,
       license: "GNU GPL-3.0",
@@ -239,7 +296,7 @@ window.SITE_CONFIG = {
       id: "2do-listy",
       repo: "2-DO-Listy",
       name: "2_DO_Listy",
-      version: "1.0.0",
+      version: "1.1.0",
       platform: "windows",
       featured: false,
       license: "GNU GPL-3.0",
@@ -295,7 +352,7 @@ window.SITE_CONFIG = {
       id: "apartmos",
       repo: "Apartmos",
       name: "Apartmos",
-      version: "1.0.0",
+      version: "1.1.0",
       platform: "windows",
       featured: false,
       license: "GNU GPL-3.0",
