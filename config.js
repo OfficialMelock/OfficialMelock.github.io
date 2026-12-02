@@ -125,7 +125,7 @@ window.SITE_CONFIG = {
       id: "allinonebaby",
       repo: "AllinOneBaby",
       name: "AllinOneBaby",
-      version: "1.0.0",
+      version: "1.1.0",
       platform: "android",
       featured: true,
       license: "GNU GPL-3.0",
@@ -153,11 +153,11 @@ window.SITE_CONFIG = {
         badge: "Neu · Top-Hit · Android",
         tagline: "All-in-One Offline Baby-Begleiter für Eltern (DE & EN)",
         summary:
-          "Still- & Fläschchen-Tracker, U-Heft & STIKO-Impfplan, Arzt-PDF, 10 HQ Stereo-Wiegenlieder, 4 × 30+ Min. Studio-Hörbücher, 12 illustrierte Erste-Hilfe-Notfälle + CPR-Metronom & MP4-Wachstums-Zeitraffer — ohne Internet-Berechtigung.",
+          "Still- & Fläschchen-Tracker mit 7/14/30-Tage-Trend-Analyse & 24h-Timeline, Baby-Profilfoto im Arzt-PDF, U-Heft & STIKO, 10 HQ Stereo-Wiegenlieder, 4 × 30+ Min. Studio-Hörbücher, 12 illustrierte Erste-Hilfe-Notfälle + CPR-Metronom & MP4-Zeitraffer — ohne Internet-Berechtigung.",
         features: [
           "100 % Offline ohne INTERNET-Berechtigung, ohne Konto & ohne Werbung",
-          "Still-Timer (Links/Rechts), Fläschchen, Beikost, Schlaf & Fütter-Alarm",
-          "Fieber-/Medizin-Protokoll, Gelbes U-Heft (U1–U9), STIKO & 1-Tipp Arzt-PDF",
+          "Still-Timer (L/R), Fläschchen, Schnell-Windel-Dialog, 7/14/30-Tage-Trendcharts & 24h-Timeline",
+          "Fieber-/Medizin-Protokoll, Gelbes U-Heft (U1–U9), STIKO & 1-Tipp Arzt-PDF mit Baby-Profilfoto",
           "10 HQ Stereo-Wiegenlieder & Einschlaf-Loops + 4 × 30+ Min. Studio-Hörbücher",
           "12 illustrierte Erste-Hilfe-Notfälle, 110-BPM Baby-CPR-Metronom & 112-Schnellwahl",
           "Privates Fotoalbum mit MP4-Zeitraffer, Still-Lampe, TOG-Guide & 4-stelligem PIN"
@@ -167,11 +167,11 @@ window.SITE_CONFIG = {
         badge: "New · Top Pick · Android",
         tagline: "All-in-One 100% Offline Baby Companion for Parents (EN & DE)",
         summary:
-          "Nursing & bottle tracker, checkups & fever PDF report, 10 HQ stereo lullabies, 4 × 30+ min studio audiobooks, 12 illustrated first-aid cards + 110 BPM CPR metronome & on-device MP4 growth timelapse — zero INTERNET permission.",
+          "Nursing & bottle tracker with 7/14/30-day trend analytics & 24h timeline, baby profile photo in Doctor PDF, U-checkups, 10 HQ stereo lullabies, 4 × 30+ min studio audiobooks, 12 illustrated first-aid cards + 110 BPM CPR metronome & MP4 timelapse — zero INTERNET permission.",
         features: [
           "100% Offline with ZERO INTERNET permission, zero accounts & zero ads",
-          "Nursing timer (L/R), bottle, solids, diaper tracker & offline feeding alarm",
-          "Timestamped fever & meds log, U1–U9 checkups, vaccines & 1-tap Doctor PDF",
+          "Nursing timer (L/R), quick diaper picker, 7/14/30-day trend bar charts & 24h timeline",
+          "Timestamped fever & meds log, U1–U9 checkups, vaccines & 1-tap Doctor PDF with baby photo",
           "10 HQ stereo lullabies & sleep loops + 4 × 30+ min offline studio audiobooks",
           "12 illustrated first-aid emergency cards, 110 BPM Baby CPR metronome & 112 dialer",
           "Private Photo Vault with MP4 timelapse, melatonin nightlight, TOG guide & PIN lock"
