@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OfficialMelock — Open-Source Windows &amp; Android Software</title>
+  <meta name="description" content="Lokale, werbefreie Open-Source-Programme für Windows &amp; Android von OfficialMelock: PDF Manager Studio, WorkPilot, Sunglasses, AndromedaLink, 2_DO_Listy, Apartmos &amp; FindYourSim." />
+  <meta name="theme-color" content="#070b14" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://officialmelock.github.io/" />
+  <meta property="og:title" content="OfficialMelock — Open-Source Windows &amp; Android Software" />
+  <meta property="og:description" content="Starke Tools für Windows &amp; Android — 100 % lokal, Open Source, ohne Abo und ohne Werbung." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="OfficialMelock — Open-Source Windows &amp; Android Software" />
+  <meta name="twitter:description" content="Starke Tools für Windows &amp; Android — 100 % lokal, Open Source, ohne Abo und ohne Werbung." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- WOW Multi-Layer Interactive Cursor Glow (disabled automatically if prefers-reduced-motion) -->
+  <div id="cursorGrid" class="cursor-grid" aria-hidden="true"></div>
+  <div id="cursorGlow" class="cursor-glow" aria-hidden="true"></div>
+  <div id="cursorAura" class="cursor-aura" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#" class="brand">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span id="brandNameText">OfficialMelock</span>
+        <span class="brand-pill">Open Source</span>
+      </a>
+
+      <nav class="nav-actions" aria-label="Navigation">
+        <a href="#apps" class="nav-link" data-i18n="navApps">Programme</a>
+        <a href="#support" class="nav-link" data-i18n="navSupport">Unterstützen</a>
+        <a href="#" class="nav-link" data-github-profile target="_blank" rel="noopener noreferrer" data-i18n="navGithub">GitHub</a>
+
+        <div class="segmented" role="group" aria-label="Language">
+          <button id="langDe" type="button" class="seg-btn active">DE</button>
+          <button id="langEn" type="button" class="seg-btn">EN</button>
+        </div>
+
+        <button id="themeToggle" type="button" class="icon-btn" aria-label="Theme umschalten">☀ Light</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-badge">
+        <span class="brand-dot" aria-hidden="true"></span>
+        <span data-i18n="heroBadge">Open-Source Software von OfficialMelock · Windows &amp; Android</span>
+      </div>
+      <h1 data-i18n="heroTitle">Starke Tools für Windows &amp; Android — 100&nbsp;% lokal, ohne Abo und ohne Werbung.</h1>
+      <p data-i18n="heroDesc">
+        Vom All-in-One PDF-Studio bis zur modularen Android-Datenschutz-Suite: Alle Programme sind Open Source, laufen lokal auf deinem Gerät und sind dauerhaft kostenlos nutzbar.
+      </p>
+      <div class="btn-row">
+        <a href="#apps" class="btn btn-primary" data-i18n="ctaExplore">Programme entdecken</a>
+        <a href="#" class="btn btn-secondary" data-kofi-link target="_blank" rel="noopener noreferrer">
+          ☕ <span data-i18n="ctaSupport">Auf Ko-fi unterstützen</span>
+        </a>
+      </div>
+
+      <div class="trust-grid">
+        <div class="trust-item">
+          <div class="trust-title" data-i18n="trust1Title">100 % Open Source</div>
+          <div class="trust-sub" data-i18n="trust1Sub">Quellcode öffentlich einsehbar (GPL / AGPL)</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-title" data-i18n="trust2Title">Offline-First &amp; Privat</div>
+          <div class="trust-sub" data-i18n="trust2Sub">Keine Werbung, kein Tracking, kein Konto</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-title" data-i18n="trust3Title">Portabel &amp; Schlank</div>
+          <div class="trust-sub" data-i18n="trust3Sub">Direkte .exe- &amp; .apk-Releases</div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-title" data-i18n="trust4Title">Verifizierte Releases</div>
+          <div class="trust-sub" data-i18n="trust4Sub">Saubere Builds über GitHub Releases</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="apps">
+      <div class="section-head">
+        <div>
+          <h2 data-i18n="appsTitle">Programme &amp; Downloads</h2>
+          <p data-i18n="appsSub">Klicke auf eine App für alle Features, Lizenzdetails und den direkten GitHub-Release-Link.</p>
+        </div>
+
+        <div class="controls">
+          <div class="segmented" role="group" aria-label="Filter">
+            <button type="button" class="seg-btn active" data-filter="all" data-i18n="filterAll">Alle (7)</button>
+            <button type="button" class="seg-btn" data-filter="windows" data-i18n="filterWin">Windows (6)</button>
+            <button type="button" class="seg-btn" data-filter="android" data-i18n="filterAnd">Android (1)</button>
+            <button type="button" class="seg-btn" data-filter="featured" data-i18n="filterTop">Top-Hits (4)</button>
+          </div>
+          <input id="searchInput" class="search-input" type="search" placeholder="Programme durchsuchen..." />
+        </div>
+      </div>
+
+      <div id="appsGrid" class="apps-grid"></div>
+      <div id="emptyState" class="empty-state" hidden data-i18n="empty">Keine Programme für diesen Filter gefunden.</div>
+    </section>
+
+    <!-- Support / Ko-fi -->
+    <section id="support" class="support-box">
+      <div>
+        <div class="support-tag" data-i18n="supportTag">100 % freiwillig · Dauerhaft werbefrei</div>
+        <h2 data-i18n="supportTitle">Sparen dir diese Programme Zeit oder Geld?</h2>
+        <p data-i18n="supportDesc">
+          Alle Tools bleiben dauerhaft kostenlos und frei von Werbung. Wenn dir eine App hilft, freue ich mich über einen kleinen Kaffee auf Ko-fi — das unterstützt Weiterentwicklung, neue Features sowie Windows- &amp; Android-Releases.
+        </p>
+      </div>
+      <div class="support-card">
+        <div style="font-weight: 800; font-size: 16px;" data-i18n="supportCardTitle">Direkt &amp; unkompliziert unterstützen</div>
+        <div style="font-size: 13px; color: var(--muted);" data-i18n="supportCardNote">0 % Plattformgebühr bei Ko-fi · Einmalig oder nach Lust &amp; Laune</div>
+        <a href="#" class="btn btn-primary" data-kofi-link target="_blank" rel="noopener noreferrer">
+          ☕ <span data-i18n="ctaSupport">Auf Ko-fi unterstützen</span>
+        </a>
+        <a href="#" class="btn btn-secondary" data-github-profile target="_blank" rel="noopener noreferrer">
+          GitHub · OfficialMelock
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>
+        <strong id="footerBrand">© 2026 OfficialMelock</strong> ·
+        <span data-i18n="footerRights">Open-Source Software · Gehostet auf GitHub Pages</span>
+      </div>
+      <div class="footer-links">
+        <a href="#" data-github-profile target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#" data-kofi-link target="_blank" rel="noopener noreferrer">Ko-fi</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Detail Modal -->
+  <div id="appModal" class="modal-backdrop" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal">
+      <div class="modal-head">
+        <div class="modal-title-group">
+          <img id="modalIcon" class="app-icon" src="" alt="" />
+          <div>
+            <div style="display:flex; align-items:baseline; gap:8px; flex-wrap:wrap;">
+              <h3 id="modalTitle" style="margin:0; font-size:21px;"></h3>
+              <span id="modalVersion" class="version"></span>
+            </div>
+            <p id="modalTagline" class="tagline" style="margin-top:2px;"></p>
+          </div>
+        </div>
+        <button id="closeModalBtn" type="button" class="icon-btn" aria-label="Schließen">✕</button>
+      </div>
+
+      <p id="modalSummary" style="margin:0; font-size:14px;"></p>
+
+      <!-- Screenshot Gallery (shown automatically whenever screenshots are configured for an app) -->
+      <div id="modalGallery" class="modal-gallery" hidden>
+        <div class="gallery-stage">
+          <img id="galleryMainImg" class="gallery-main-img" src="" alt="" />
+          <button id="galleryPrevBtn" type="button" class="gallery-nav gallery-prev" aria-label="Vorheriger Screenshot">‹</button>
+          <button id="galleryNextBtn" type="button" class="gallery-nav gallery-next" aria-label="Nächster Screenshot">›</button>
+          <span id="galleryCaption" class="gallery-caption"></span>
+        </div>
+        <div id="galleryThumbs" class="gallery-thumbs"></div>
+      </div>
+
+      <div>
+        <div style="font-size:12px; font-weight:700; text-transform:uppercase; color:var(--muted); margin-bottom:8px;" data-i18n="modalFeatures">Highlights &amp; Funktionen</div>
+        <ul id="modalFeatures" class="modal-features"></ul>
+      </div>
+
+      <div class="spec-box">
+        <div class="spec-row"><span class="spec-label" data-i18n="modalPkg">Plattform &amp; Paket</span><strong id="modalPkg"></strong></div>
+        <div class="spec-row"><span class="spec-label" data-i18n="modalLicense">Lizenz</span><strong id="modalLicense"></strong></div>
+        <div class="spec-row"><span class="spec-label" data-i18n="modalRepo">Repository</span><a id="modalRepoLink" href="#" target="_blank" rel="noopener noreferrer" style="color:var(--primary); font-weight:700;"></a></div>
+      </div>
+
+      <p class="modal-trust-note" data-i18n="modalTrustNote">
+        Quellcode vollständig einsehbar · Jedes GitHub Release erscheint mit SHA-256-Prüfsumme zur Verifizierung.
+      </p>
+
+      <div class="btn-row">
+        <a id="modalReleasesBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary" style="flex:1;">Zu GitHub Releases</a>
+        <a id="modalCodeBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" style="flex:1;">Quellcode (GitHub)</a>
+      </div>
+
+      <div class="modal-kofi-row">
+        <a href="#" data-kofi-link target="_blank" rel="noopener noreferrer" class="modal-kofi-link">
+          ☕ <span data-i18n="modalKofi">Gefällt dir diese App? Freiwillig auf Ko-fi unterstützen</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Lightbox for Screenshots -->
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot-Ansicht">
+    <button id="closeLightboxBtn" type="button" class="icon-btn lightbox-close" aria-label="Schließen">✕</button>
+    <img id="lightboxImg" class="lightbox-img" src="" alt="" />
+    <div id="lightboxCaption" class="lightbox-caption"></div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
