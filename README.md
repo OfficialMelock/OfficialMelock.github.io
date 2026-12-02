@@ -21,7 +21,7 @@ Kein Abo · Keine Werbung · Kein Tracking · Kein Cloud-Zwang
 
 | | Programm | Plattform | Version | Lizenz | Download |
 | :---: | :--- | :--- | :---: | :--- | :--- |
-| <img src="assets/icons/pdf-manager.png" width="28" /> | **[PDF Manager Studio](https://github.com/OfficialMelock/PDF-Manager-Studio)** | Windows 11 (x64) | `v2.0.0` | GNU AGPL-3.0 | [Latest Release](https://github.com/OfficialMelock/PDF-Manager-Studio/releases/latest) |
+| <img src="assets/icons/pdf-manager.png" width="28" /> | **[PDF Manager Studio](https://github.com/OfficialMelock/PDF-Manager-Studio)** | Windows 11 (x64) | `v2.1.0` | GNU AGPL-3.0 | [Latest Release](https://github.com/OfficialMelock/PDF-Manager-Studio/releases/latest) |
 | <img src="assets/icons/workpilot.png" width="28" /> | **[WorkPilot](https://github.com/OfficialMelock/WorkPilot)** | Windows 10/11 (x64) | `v1.0.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/WorkPilot/releases/latest) |
 | <img src="assets/icons/sunglasses.svg" width="28" /> | **[Sunglasses](https://github.com/OfficialMelock/Sunglasses)** | Android 8+ (APK) | `v4.3.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/Sunglasses/releases/latest) |
 | <img src="assets/icons/andromedalink.png" width="28" /> | **[AndromedaLink](https://github.com/OfficialMelock/AndromedaLink)** | Windows 10/11 (x64) | `v1.5.0` | GNU GPL-3.0 | [Latest Release](https://github.com/OfficialMelock/AndromedaLink/releases/latest) |

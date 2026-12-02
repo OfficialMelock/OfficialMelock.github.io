@@ -12,7 +12,7 @@ window.SITE_CONFIG = {
       id: "pdf-manager",
       repo: "PDF-Manager-Studio",
       name: "PDF Manager Studio",
-      version: "2.0.0",
+      version: "2.1.0",
       platform: "windows",
       featured: true,
       license: "GNU AGPL-3.0",
@@ -45,7 +45,7 @@ window.SITE_CONFIG = {
           "Native Windows-11-OCR & direkter Dokumenten-Scanner",
           "Konvertieren (Office & Bilder/HEIF) und Komprimieren",
           "Schwärzen (Redaction), Passwortschutz, Vergleich & Metadaten",
-          "Als Setup-Installer oder USB-portable Einzeldatei",
+          "Als Setup-Installer oder USB-portable Einzeldatei (DE / EN)",
           "Kein Abo, kein Tracking, keine Online-Uploads"
         ]
       },
@@ -59,7 +59,7 @@ window.SITE_CONFIG = {
           "Native Windows 11 OCR & integrated document scanner",
           "Office & image/HEIF conversion plus smart compression",
           "Redaction, encryption, visual PDF diff & metadata cleaner",
-          "Available as Windows Setup Wizard or USB-portable build",
+          "Available as Windows Setup Wizard or USB-portable build (EN / DE)",
           "Zero subscriptions, zero tracking, zero file uploads"
         ]
       }
