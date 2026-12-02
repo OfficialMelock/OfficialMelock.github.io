@@ -1,16 +1,19 @@
-# OfficialMelock — GitHub Pages Portfolio Site
+OfficialMelock — Software Portfolio
 
-Static, zero-dependency, zero-tracker portfolio website for all open-source Windows & Android apps by **OfficialMelock**.
+Source code of officialmelock.github.io — a fast, zero-dependency, zero-tracker portfolio website for free & open-source Windows and Android tools by OfficialMelock.
 
-- **GitHub:** [github.com/OfficialMelock](https://github.com/OfficialMelock)
-- **Ko-fi:** [ko-fi.com/officialmelock](https://ko-fi.com/officialmelock)
-- **Website:** `https://officialmelock.github.io`
-
-## Configuration
-All app metadata, versions, and account handles (`githubUser`, `kofiHandle`) are centrally managed in `config.js`.
-
-## Deploy to GitHub Pages
-1. Create a public GitHub repository named `OfficialMelock.github.io`.
-2. Push the contents of this `site/` folder to the `main` branch.
-3. In GitHub → **Settings → Pages**, set Source to `Deploy from a branch` (`main` / `/ (root)`).
-4. Your site goes live within 1–2 minutes at `https://officialmelock.github.io`.
+Live Website: https://officialmelock.github.io
+GitHub: github.com/OfficialMelock
+Support (voluntary): ko-fi.com/officialmelock
+Featured Open-Source Software
+App	Platform	Version	License	Downloads
+PDF Manager Studio	Windows 11 (x64)	v2.0.0	GNU AGPL-3.0	Latest Release
+WorkPilot	Windows 10/11 (x64)	v1.0.0	GNU GPL-3.0	Latest Release
+Sunglasses	Android 8+ (APK)	v4.3.0	GNU GPL-3.0	Latest Release
+AndromedaLink	Windows 10/11 (x64)	v1.5.0	GNU GPL-3.0	Latest Release
+2_DO_Listy	Windows 10/11 (x64)	v1.0.0	GNU GPL-3.0	Latest Release
+Apartmos	Windows 10/11 (x64)	v1.0.0	GNU GPL-3.0	Latest Release
+FindYourSim	Windows 10/11 (x64)	v3.0.0	GNU GPL-3.0	Latest Release
+Privacy & Tech Stack
+100% static HTML, CSS & Vanilla JS — zero frameworks, zero cookies, zero analytics, zero third-party CDNs.
+Every release binary ships with verifiable SHA256SUMS.txt checksums on GitHub Releases.
